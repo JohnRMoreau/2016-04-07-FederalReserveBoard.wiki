@@ -26,7 +26,7 @@ In this workshop we're going to be focusing just on
 - per-capita GDP
 
 We'll work with this data as a spreadsheet and read it in to R and SQL. It is also available as an R package
-[https://github.com/jennybc/gapminder](https://github.com/jennybc/gapminder)
+([repo](https://github.com/jennybc/gapminder), [CRAN](cloud.r-project.org/package=gapminder))
 and there are some nice summary statistics and visualizations. 
 
 There's also a great TED talk by Hans Rosling on this dataset and some awesome statistics.  
