@@ -44,7 +44,7 @@ Download the data for this workshop from [this link](https://github.com/JohnRMor
 * [SQL lessons](https://github.com/tracykteal/sql-gapminder/blob/gh-pages/sql.md)
 
 <a name="schedule"></a>
-### Tenative Schedule
+### Tentative Schedule
 ### Day 1
 <table>
 <tr><td>8:30</td><td>Welcome and Introduction</td></tr>
