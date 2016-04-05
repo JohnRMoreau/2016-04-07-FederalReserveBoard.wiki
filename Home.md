@@ -40,8 +40,7 @@ We'll work with this data as a spreadsheet and read it in to R and SQL. It is al
 ([repo](https://github.com/jennybc/gapminder), [CRAN](cloud.r-project.org/package=gapminder))
 and there are some nice summary statistics and visualizations. 
 
-There's also a great TED talk by Hans Rosling on this dataset and some awesome statistics.  
-[http://www.ted.com/talks/hans_rosling_shows_the_best_stats_you_ve_ever_seen?language=en](http://www.ted.com/talks/hans_rosling_shows_the_best_stats_you_ve_ever_seen?language=en)
+There's also a [great TED talk by Hans Rosling](http://www.ted.com/talks/hans_rosling_shows_the_best_stats_you_ve_ever_seen?language=en) on this dataset and some awesome statistics.  
 
 <a name="data"></a>
 #### Downloading the data
@@ -130,4 +129,3 @@ After the workshop, we will post a survey link here so you can provide feedback 
 
 ### <a name="after">After the Workshop - Reference materials
 We will post links here to different resources you can use after the workshop. The best way to learn these skills is to practice them. These materials will you help you build on the foundation built in the workshop. 
-
