@@ -38,9 +38,9 @@ Download the data for this workshop from [this link](https://github.com/JohnRMor
 * Clean data for R and SQL - gapminder-FiveYearData.csv
 
 **Lesson materials**
-* [Spreadsheet lessons](johnrmoreau.github.io/spreadsheet-gapminder-lesson/)
-* [OpenRefine lessons](johnrmoreau.github.io/openrefine-gapminder-lesson/)
-* [R lessons](http://tracykteal.github.io/r-novice-gapminder/)
+* [Spreadsheet lessons](http://johnrmoreau.github.io/spreadsheet-gapminder-lesson)
+* [OpenRefine lessons](http://johnrmoreau.github.io/openrefine-gapminder-lesson)
+* [R lessons](http://tracykteal.github.io/r-novice-gapminder)
 * [SQL lessons](http://johnrmoreau.github.io/sql-gapminder-lesson-DC)
 
 <a name="schedule"></a>
@@ -50,7 +50,7 @@ Download the data for this workshop from [this link](https://github.com/JohnRMor
 <tr><td>8:30</td><td>Welcome and Introduction</td></tr>
 <tr><td>9:00</td><td><a href=http://johnrmoreau.github.io/spreadsheet-gapminder-lesson</a></td></tr>
 <tr><td>10:15</td><td>Coffee</td></tr>
-<tr><td>10:45</td><td><a href=johnrmoreau.github.io/openrefine-gapminder-lesson>OpenRefine for data cleaning</a></td></tr>
+<tr><td>10:45</td><td><a href=http://johnrmoreau.github.io/openrefine-gapminder-lesson>OpenRefine for data cleaning</a></td></tr>
 <tr><td>12:00</td><td>Lunch</td></tr>
 <tr><td>1:00</td><td>
 Introduction to RStudio and R<br>
