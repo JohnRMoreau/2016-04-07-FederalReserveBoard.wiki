@@ -32,8 +32,7 @@ There's also a great TED talk by Hans Rosling on this dataset and some awesome s
 [http://www.ted.com/talks/hans_rosling_shows_the_best_stats_you_ve_ever_seen?language=en](http://www.ted.com/talks/hans_rosling_shows_the_best_stats_you_ve_ever_seen?language=en)
 
 **Downloading the data**  
-Download the data for this workshop from [https://www.dropbox.com/s/t6b8z6h0ib8uw02/gapminder.zip?dl=0](https://www.dropbox.com/s/t6b8z6h0ib8uw02/gapminder.zip?dl=0)  
-The data includes
+Download the data for this workshop from [this link](https://github.com/JohnRMoreau/2016-04-07-FederalReserveBoard/raw/gh-pages/data/gapminder-sql-data.zip). The data includes
 * Messy spreadsheet data - gapminder-messy.xls or gapminder-messy.xlsx
 * Messy data for cleaning in OpenRefine - gapminder-messy-openrefine.csv
 * Clean data for R and SQL - gapminder-FiveYearData.csv
