@@ -79,8 +79,8 @@ Introduction to RStudio and R<br>
 
 <tr><td>1:00</td><td>Functions and data manipulation in R<br>
 - <a href=http://tracykteal.github.io/r-novice-gapminder/07-functions.html>Functions</a><br>
-- <a href=http://swcarpentry.github.io/r-novice-gapminder/12-plyr.html)plyr</a><br>
-- <a href=http://swcarpentry.github.io/r-novice-gapminder/13-dplyr.html)dplyr</a><br>
+- <a href=http://swcarpentry.github.io/r-novice-gapminder/12-plyr.html>plyr</a><br>
+- <a href=http://swcarpentry.github.io/r-novice-gapminder/13-dplyr.html>dplyr</a><br>
 </td></tr>
 
 <tr><td>2:30</td><td>
