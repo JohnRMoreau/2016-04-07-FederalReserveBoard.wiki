@@ -7,8 +7,7 @@
 
 
 
-[Workshop materials](#materials)
-[Tenative Schedule](#schedule)
+[Workshop materials](#materials) |  [Tenative Schedule](#schedule)
 
 <a name="materials"></a>
 ### Workshop Materials
