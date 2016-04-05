@@ -38,19 +38,19 @@ Download the data for this workshop from [this link](https://github.com/JohnRMor
 * Clean data for R and SQL - gapminder-FiveYearData.csv
 
 **Lesson materials**
-* [Spreadsheet lessons](http://tracykteal.github.io/gapminder-spreadsheet/)
-* [OpenRefine lessons](https://github.com/tracykteal/openrefine-gapminder/blob/gh-pages/00-starting-with-OpenRefine.md)
+* [Spreadsheet lessons](johnrmoreau.github.io/spreadsheet-gapminder-lesson/)
+* [OpenRefine lessons](johnrmoreau.github.io/openrefine-gapminder-lesson/)
 * [R lessons](http://tracykteal.github.io/r-novice-gapminder/)
-* [SQL lessons](https://github.com/tracykteal/sql-gapminder/blob/gh-pages/sql.md)
+* [SQL lessons](http://johnrmoreau.github.io/sql-gapminder-lesson-DC)
 
 <a name="schedule"></a>
 ### Tentative Schedule
 ### Day 1
 <table>
 <tr><td>8:30</td><td>Welcome and Introduction</td></tr>
-<tr><td>9:00</td><td><a href=http://tracykteal.github.io/gapminder-spreadsheet/>Data organization in spreadsheets</a></td></tr>
+<tr><td>9:00</td><td><a href=http://johnrmoreau.github.io/spreadsheet-gapminder-lesson</a></td></tr>
 <tr><td>10:15</td><td>Coffee</td></tr>
-<tr><td>10:45</td><td><a href=https://github.com/tracykteal/openrefine-gapminder/blob/gh-pages/00-starting-with-OpenRefine.md>OpenRefine for data cleaning</a></td></tr>
+<tr><td>10:45</td><td><a href=johnrmoreau.github.io/openrefine-gapminder-lesson>OpenRefine for data cleaning</a></td></tr>
 <tr><td>12:00</td><td>Lunch</td></tr>
 <tr><td>1:00</td><td>
 Introduction to RStudio and R<br>
@@ -69,26 +69,33 @@ Introduction to RStudio and R<br>
 
 ### Day 2
 <table>
-<tr><td>9:00</td><td>Introducing Day 2</td></tr>
-<tr><td>9:10</td><td>Functions and plotting in R<br>
-- Review dataframes<br>
-- <a href=http://tracykteal.github.io/r-novice-gapminder/08-plot-ggplot2.html>ggplot for Plotting</a><br>
-- <a href=http://www.cookbook-r.com/Graphs/>R Cookbook for Plotting</a><br>
-- <a href=http://tracykteal.github.io/r-novice-gapminder/11-writing-data.html>Writing data</a><br>
+<tr><td>8:30</td><td>Day 2 Welcome</td></tr>
+<tr><td>8:40</td><td><a href=http://johnrmoreau.github.io/sql-gapminder-lesson-DC>SQL for data management</a>
 </td></tr>
-<tr><td>10:20</td><td>Coffee</td></tr>
-<tr><td>10:40</td><td>
-- <a href=http://tracykteal.github.io/r-novice-gapminder/07-functions.html>Functions</a><br>
-- <a href=http://tracykteal.github.io/r-novice-gapminder/12-plyr.html>plyr for subsetting data</a><br>
-- R Shiny
-</td></tr>
+<tr><td>10:15</td><td>Coffee</td></tr>
+<tr><td>10:30</td><td>SQL Part 2</td></tr>
+<tr><td>11:30</td><td>SQL and R</td></tr>
 <tr><td>12:00</td><td>Lunch</td></tr>
-<tr><td>1:00</td><td><a href=https://github.com/tracykteal/sql-gapminder/blob/gh-pages/sql.md>SQL for data management</a>
+
+<tr><td>1:00</td><td>Functions and data manipulation in R<br>
+- <a href=http://tracykteal.github.io/r-novice-gapminder/07-functions.html>Functions</a><br>
+- <a href=http://swcarpentry.github.io/r-novice-gapminder/12-plyr.html)plyr</a><br>
+- <a href=http://swcarpentry.github.io/r-novice-gapminder/13-dplyr.html)dplyr</a><br>
 </td></tr>
-<tr><td>2:30</td><td>Coffee</td></tr>
-<tr><td>3:00</td><td>SQL, R and capstone</td></tr>
+
+<tr><td>2:30</td><td>
+Coffee</td></tr>
+
+<tr><td>2:45</td><td>
+Graphics and reporting in R<br>
+- <a href=http://tracykteal.github.io/r-novice-gapminder/08-plot-ggplot2.html>ggplot2 for Plotting</a><br>
+- <a href=http://resbaz.github.io/r-intermediate-gapminder/18-rmd.html>R Markdown and knitr</a> <br>
+- Capstone - Time Permitting<br>
+</td></tr>
 <tr><td>4:00</td><td>Wrap up</td></tr>
 </table>
+
+
 
 #### Additional Materials
 
