@@ -13,7 +13,7 @@
 ### Workshop Materials
 
 #### About the Data
-In this workshop, we will be using a subset of the Gapminder dataset [http://www.gapminder.org](http://www.gapminder.org). This is world wide statistical data collected and curated to allow for 
+In this workshop, we will be using a subset of the [Gapminder](http://www.gapminder.org) dataset. This is world wide statistical data collected and curated to allow for 
 a 'fact based worldview'. This data includes things like employment rates, birth rates, death rates, % of GDP that's Agriculture and many, many more data types. There are currently 519 overall, with time series for each. 
 
 In this workshop we're going to be focusing just on
